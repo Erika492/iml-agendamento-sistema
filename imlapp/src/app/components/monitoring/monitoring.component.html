@@ -1,0 +1,31 @@
+<app-header></app-header>
+<div class="container-fluid">
+    <div class="bigger">
+      <div id="top">
+        <h2>Acompanhar agendamento</h2>
+      </div>
+  
+      <form (ngSubmit)="searchAppointmentsWithCPForProtocol()" #form="ngForm">
+        <div class="form-group">
+          <label for="input2">Digite o seu CPF:<span class="mandatory">*</span></label>
+          <input type="text" class="form-control" id="input2" name="cpf" [(ngModel)]="formattedCPF" (input)="CPFformat($event)" required>
+        </div>
+  
+        <div id="botton-monitoring" class="col-md-12 d-flex justify-content-between">
+          <a routerLink="/inicio">
+          <button id="return-monitoring" type="button" class="btn btn-secondary ">Voltar</button>
+          </a>
+          <button id="accompany" type="submit" class="btn btn-primary">Acompanhar</button>
+        </div>
+      </form>
+      <div class="response-data" [ngStyle]="{ 'display': isHidden ? 'block' : 'none' }">
+        <h3>Dados do Agendamento:</h3>
+        <div *ngFor="let appointment of response">
+          <p> <strong>Nome: </strong> {{ appointment.fullName }}</p>
+          <p> <strong> Número de Protocolo:</strong> {{ appointment.protocol }}</p>
+          <p> <strong>Status:</strong> {{ appointment.status }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+<app-footer></app-footer>

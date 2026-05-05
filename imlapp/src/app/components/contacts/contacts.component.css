@@ -1,0 +1,23 @@
+#contacts {
+    margin-bottom: 8%;
+}
+
+.card-header {
+    background-color: #333;
+    color: white;
+}
+
+.card-body2 {
+    border-style: inherit;
+    box-shadow: 0px 0px 5px rgba(62, 57, 57, 0.5);
+}
+
+#cardContact {
+    width: 144px; 
+}
+
+@media (max-width: 575px) {
+    #cardContact {
+        width: auto; 
+    }
+}

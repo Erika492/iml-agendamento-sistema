@@ -1,0 +1,22 @@
+#about-home{
+    height: 100%;
+    margin-bottom: 90px;
+}
+
+#carddpvat{
+    width: 100%;
+}
+
+.card-header{
+    background-color: #333;
+    color: white;
+}
+
+h3{
+    margin-top: 45px;
+    margin-bottom: 30px;
+}
+
+#list{
+    margin-bottom: 40px;
+}

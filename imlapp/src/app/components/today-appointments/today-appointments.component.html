@@ -1,0 +1,49 @@
+<app-sidebar-police-area></app-sidebar-police-area>
+
+<div class="content" id="policeArea">
+    <app-sidebar-police-area></app-sidebar-police-area>
+    <div class="col py-3" id="cards">
+        <div class="container">
+            <div class="container-fluid col-12" id="table-adm">
+                <table class="table table-hover table-sm">
+                    <thead>
+                        <tr>
+                            <th id="name" scope="col" colspan="6">
+                                Agendamentos do dia
+                            </th>
+                        </tr>
+                        <tr>
+                            <th scope="col">Protocolo</th>
+                            <th scope="col">Nome</th>
+                            <th scope="col">CPF</th>
+                            <th scope="col">Telefone</th>
+                            <th scope="col">Horário</th>
+                            <th scope="col">Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor="let appointment of appointmentsToday; let i = index">
+                            <td>{{ appointment.protocol }}</td>
+                            <td>{{ appointment.fullName }}</td>
+                            <td>{{ appointment.cpf }}</td>
+                            <td>{{ appointment.phone }}</td>
+                            <td>{{ appointment.hour }}</td>
+                            <td>
+                                <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                    <a id="button-police">
+                                        <button class="btn btn-primary btn-danger me-md-2 mr-1"
+                                            type="button" (click)="confirmMissedAppointment(i)">Não compareceu</button>
+                                        <button class="btn btn-primary btn-success" type="button" (click)="confirmConfirm(i)">Finalizar</button>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+                <div class="text-center col-12">Total de registros: {{appointmentsToday.length}}</div>
+            </div>
+        </div>
+
+    </div>
+</div>

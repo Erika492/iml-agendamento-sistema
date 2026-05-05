@@ -1,0 +1,103 @@
+<app-header></app-header>
+
+<div id="everything mx-auto" class="container-fluid">
+    <div id="my-box">
+        <div class="form">
+            <form class="row" [formGroup]="formAppointment" (ngSubmit)="sendForm()">
+                <div class="container">
+                    <div class="row justify-content-center">
+                      <h1>Agendamento de serviço DPVAT</h1>
+                    </div>
+                  </div>
+                <div class="col-12">
+                    <h2>Informe seus dados pessoais</h2>
+                </div>
+                <div class="col-md-12">
+                    <label for="name" class="form-label">Nome Completo<span class="mandatory">*</span></label>
+                    <input type="text" class="form-control" formControlName="fullName" />
+                </div>
+                <div class="col-md-6">
+                    <label for="cpf" class="form-label">CPF<span class="mandatory">*</span></label>
+                    <input type="text" class="form-control" formControlName="cpf" (input)="CPFformat($event)" />
+                </div>
+
+                <div class="col-md-6">
+                    <label for="telefone" class="form-label">Telefone<span class="mandatory">*</span></label>
+                    <input type="text" class="form-control" formControlName="phone" (input)="phoneformat($event)" />
+                </div>
+                <div class="col-md-12">
+                    <label for="email" class="form-label">Email<span class="mandatory">*</span></label>
+                    <input type="text" class="form-control" formControlName="email" />
+                </div>
+                <div id="title-scheadule" class="col-12">
+                    <h2>Informe seus dados de endereço</h2>
+                </div>
+                <div class="col-md-6">
+                    <label for="cep" class="form-label">CEP <span class="mandatory">*</span></label>
+                    <input placeholder="Ex: 00000-000" class="form-control" name="cep" formControlName="cep" type="text"
+                        id="cep" value="" size="10" maxlength="9" (blur)="pesquisarCEP($event)" />
+                </div>
+
+                <div class="col-md-6">
+                    <label for="address" class="form-label">Rua<span class="mandatory">*</span></label>
+                    <input name="rua" type="text" id="rua" size="60" formControlName="street" class="form-control" />
+                </div>
+
+                <div class="col-md-6">
+                    <label for="neighborhood" class="form-label">Bairro<span class="mandatory">*</span></label>
+                    <input name="bairro" type="text" id="bairro" formControlName="district" size="40"
+                        class="form-control" />
+                </div>
+
+                <div class="col-md-6">
+                    <label for="number" class="form-label">Número<span class="mandatory">*</span></label>
+                    <input type="text" class="form-control" formControlName="number" />
+                </div>
+
+                <div class="col-md-6">
+                    <label for="address" class="form-label">Cidade<span class="mandatory">*</span></label>
+                    <input name="cidade" type="text" id="cidade" formControlName="city" size="40"
+                        class="form-control" />
+                </div>
+                <div class="col-md-6">
+                    <label for="address" class="form-label">Estado<span class="mandatory">*</span></label>
+                    <input name="uf" type="text" id="uf" size="2" formControlName="state" class="form-control" />
+                </div>
+                <div class="col-md-12">
+                    <label for="complement" class="form-label">Complemento</label>
+                    <input type="text" class="form-control" formControlName="complement" />
+                </div>
+
+                <div class="container mt-4">
+                    <div class="row">
+                        <div class="col-12">
+                            <h2>Envie o comprovante de pagamento</h2>
+                        </div>
+                        <div class="col-12">
+                            
+                                <div class="mb-3">
+                                    <label for="document" class="form-label">Adicione o comprovante:</label>
+                                    <input type="file" id="inputReceipt" class="form-control" name="file"
+                                        accept=".pdf" (change)="onFileSelected($event)"
+                                        formControlName="file">
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <a routerLink="/sobre-dpvat">
+                                        <button type="button" class="btn btn-secondary">Voltar</button>
+                                    </a>
+                                    <a>
+                                        <button type="submit" class="btn btn-primary"
+                                        [disabled]="!SelectedReceipt && !verificarFormulario()">Agendar</button>
+                                    </a>
+                                </div>
+                                
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<app-footer></app-footer>
+

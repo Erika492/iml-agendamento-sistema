@@ -1,0 +1,20 @@
+<app-header></app-header>
+<div class="container-fluid col-10">
+  <div id="box5">
+    <h5 id="title1"> Selecione uma data de agendamento:</h5>
+    <select class="form-control" id="scheduleDateSelect" (change)="selectDate($event)">
+      <option>Seleciona uma data abaixo:</option>
+      <option *ngFor="let date of schedule" [value]="date.date">{{ date.date }}</option>
+    </select>
+
+    <h5 id="title2">Selecione uma hora de agendamento:</h5>
+    <select class="form-control" id="scheduleHourSelect" (change)="selectHour($event)">
+      <option>Seleciona uma hora abaixo:</option>
+      <option *ngFor="let hour of availableHours" [value]="hour.hour">{{ hour.hour }}</option>
+    </select>
+    <div id="botton-confirm" class="d-flex justify-content-end">
+      <button class="btn btn-primary btn-success" id="button-confirm" type="button" (click)="confirmSchedule()">Confirmar</button>
+    </div>
+  </div>
+</div>
+<app-footer></app-footer>

@@ -1,0 +1,63 @@
+<app-header></app-header>
+<div class="container-fluid">
+    <div id="box">
+        <div id="teste" class="form-address">
+            <form class="row" [formGroup]="Form2">
+                <div id="progress" class="col-2">
+                    <div id="color" class="progress-bar bg-info" role="progressbar" aria-valuenow="50" aria-valuemin="0"
+                        aria-valuemax="100">50%</div>
+                </div>
+                <div id="title-scheadule" class="col-12">
+                    <h2>Informe seu endereço</h2>
+                </div>
+                <div class="col-md-6">
+                    <label for="cep" class="form-label">CEP <span class="mandatory">*</span></label>
+                    <input placeholder="Ex: 00000-000" class="form-control" name="cep" formControlName="cep" type="text" id="cep" value=""
+    size="10" maxlength="9" (blur)="pesquisarCEP($event)">
+
+                </div>
+
+                <div class="col-md-6">
+                    <label for="address" class="form-label">Rua<span class="mandatory">*</span></label>
+                    <input name="rua" type="text" id="rua" size="60" formControlName="rua" class="form-control">
+                </div>
+
+                <div class="col-md-6">
+                    <label for="neighborhood" class="form-label">Bairro<span class="mandatory">*</span></label>
+                    <input name="bairro" type="text" id="bairro" formControlName="bairro" size="40" class="form-control">
+                </div>
+
+                <div class="col-md-6">
+                    <label for="number" class="form-label">Número<span class="mandatory">*</span></label>
+                    <input type="text" class="form-control" formControlName="numero">
+                </div>
+
+                <div class="col-md-6">
+                    <label for="complement" class="form-label">Complemento</label>
+                    <input type="text" class="form-control" formControlName="complemento">
+                </div>
+
+                <div class="col-md-6">
+                    <label for="address" class="form-label">Cidade<span class="mandatory">*</span></label>
+                    <input name="cidade" type="text" id="cidade" formControlName="cidade" size="40" class="form-control">
+                </div>
+                <div class="col-md-12">
+                    <label for="address" class="form-label">Estado<span class="mandatory">*</span></label>
+                    <input name="uf" type="text" id="uf" size="2" formControlName="estado" class="form-control">
+                </div>
+
+                <div id="confirm" class="col-md-12 d-flex justify-content-between">
+                    <a routerLink="/schedule-form">
+                        <button id="back" type="button" class="btn btn-secondary">Voltar</button>
+                    </a>
+                    <a routerLink="/days-form">
+                        <button id="advance" type="submit" class="btn btn-primary"
+                            [disabled]="!verificarFormulario2()">Avançar</button>
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<app-footer></app-footer>

@@ -1,0 +1,35 @@
+<app-header></app-header>
+<div class="container-fluid">
+    <div id="box3">
+      <div class="form">
+        <div id="progress" class="col-2">
+          <div id="color" class="progress-bar bg-info" role="progressbar" aria-valuenow="75" aria-valuemin="0"
+               aria-valuemax="100">75%
+          </div>
+        </div>
+        <form class="row " [formGroup]="meuForm">
+          <div id="title-days" class="col-12">
+            <h2>Selecione a data e o horário para o atendimento</h2>
+          </div>
+  
+          <div id="date" class="col-md-6">
+            <input type="date" class="form-control" formControlName="selectedDate">
+          </div>
+  
+          <div id="time" class="col-md-6">
+            <input id="hora" type="time" step="2" class="form-control" formControlName="selectedTime" />
+          </div>
+  
+          <div id="days-btn" class="col-md-12 d-flex justify-content-between">
+            <a routerLink="/schedule-form2">
+              <button id="back" type="button" class="btn btn-secondary">Voltar</button>
+            </a>
+            <a routerLink="/payment-form">
+              <button id="advance" type="submit" class="btn btn-primary" [disabled]="!verificarFormulario()">Avançar</button>
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+<app-footer></app-footer>

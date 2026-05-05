@@ -1,0 +1,34 @@
+<app-sidebar-police-area></app-sidebar-police-area>
+
+<div>
+  <div class="row">
+    <div class="container col-12 date-container">
+      <h2>Cadastro de datas para atendimentos</h2>
+      <form [formGroup]="formDate" (ngSubmit)="onSubmit()">
+        <div class="form-group">
+          <label for="date">Data:</label>
+          <input type="text" class="form-control" formControlName="date" id="date" (input)="formatDate($event)">
+        </div>
+        <button type="submit" id="button" class="btn btn-primary">Cadastrar</button>
+      </form>
+    </div>
+    <div class="col-12" id="table">
+      <div class="table-schedule table-responsive">
+        <table class="table">
+          <thead>
+            <tr>
+              <th scope="col">Dia</th>
+              <th scope="col" class="mr-10">Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-schedule">
+            <tr *ngFor="let date of schedule; let i = index">
+              <td>{{date.date}}</td>
+              <td><button type="button" class="btn btn-danger" (click)="deleteSchedule(i)">Excluir data</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

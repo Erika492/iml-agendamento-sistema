@@ -1,0 +1,18 @@
+#table-adm{
+    margin-top: 2%;
+}
+
+.table{
+    background-color: #f8f7f7;
+    
+}
+
+.table th {
+    text-align: center;
+    background-color: #D9D9D9;
+    color: #000000;
+}
+td{
+    text-align: center;
+}
+

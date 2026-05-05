@@ -1,0 +1,29 @@
+#profile, #reset-password{
+    margin-top: 5%;
+    margin-left: 5%;
+}
+#profile h2,
+#reset-password h2{
+    padding-left: 1%;
+    margin-bottom: 2%;
+}
+#options,
+#options-profile{
+    margin-top: 1%;
+    margin-left: 1.5%;
+    margin-bottom: 1%;
+}
+#save{
+    margin-left: 2%;
+}
+#my-box,#box-password{
+    border-style:groove;
+    border-color: #0dcaf0;
+    border-radius: 15px;
+    margin-top: 5%;
+
+}
+h1{
+    margin-top: 4%;
+    font-weight:bold ;
+}

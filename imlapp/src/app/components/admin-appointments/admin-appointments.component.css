@@ -1,0 +1,28 @@
+.table{
+    background-color: #f8f7f7;    
+}
+
+#table-adm{
+    margin-top: 2%;
+}
+
+.table th {
+    text-align: center;
+    background-color: #D9D9D9;
+    color: #030303;
+}
+
+#button-police{
+   margin-right: 15px;
+}
+
+.col{
+    padding-left: 0 !important;
+}
+td{
+    text-align: center;
+}
+.btn-link{
+    margin-top: -6px;
+
+}

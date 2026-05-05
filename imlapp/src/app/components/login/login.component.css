@@ -1,0 +1,117 @@
+#everything{
+    display: contents;
+
+}
+
+
+form div{
+  display: grid;
+  gap: 0.5em;
+  margin-bottom: 0.5em;
+  align-items: center;
+
+}
+.container-fluid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1.2%;
+}
+
+#my-box {
+  height: 5%;
+  width: 45%;
+  border: none;
+  padding: 5%;
+  background-color:  rgba(136, 136, 136, 0.2);
+  border-radius: 15px;
+  box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.5);
+  margin-top: 5%;
+  margin-bottom: 3%;
+}
+
+
+.form{
+    width: 100%;
+}
+
+
+.form input {
+    height: 110%;
+    border-radius: 10px;
+    box-sizing: border-box;
+
+}
+.form label{
+    height: 0.8em;
+    margin-top: 5%;
+}
+#title {
+  margin-bottom: 50%;
+}
+
+#everything, #title{
+
+    display: contents;
+
+
+}
+#confirm{
+    justify-content: center;
+
+}
+#back,#login{
+    width: 100px;
+    margin-top: 10px;
+}
+
+#title{
+  display: block;
+  color: #000000;
+  height: 2em;
+  font-weight: bold;
+  margin-bottom:1px;
+  font-size: 35px;
+}
+
+
+.bg-login{
+  background-color: #25A244;
+  border-radius: 10px;
+  margin-top: 5%;
+
+
+}
+#login-police a{
+  color: #000000;
+}
+#login-police a:hover{
+  text-decoration: none;
+  color: #0026ff;
+
+}
+
+.password-reset-link, #btn-adm a {
+  text-decoration: none; /* Remova o sublinhado padrão do link */
+  color: #000000; /* Cor do link (pode ser a cor que você preferir) */
+  transition: color 0.3s; /* Adiciona uma transição suave para a mudança de cor */
+  padding-top: 2%;
+}
+
+.password-reset-link:hover, #btn-adm a:hover {
+  color: #000000;
+
+}
+
+.password-reset-link {
+  padding-top: 2%;
+}
+
+
+#btn-adm a {
+  margin-top: 10%;
+}
+.mandatory{
+  color: red;
+}
+

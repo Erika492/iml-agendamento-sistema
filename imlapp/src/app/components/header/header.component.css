@@ -1,0 +1,90 @@
+#navbar{
+    box-shadow: 0 2px 4px 0 rgba(136, 136, 136, 0.2);
+    background: #333;
+    
+  }
+  #navbarSupportedContent {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+    .centered-buttons {
+      text-align: center;
+      margin-top: 100px;
+  }
+  
+  .image-button {
+      display: inline-block;
+      width: 200px;
+      text-align: center;
+      font-size: 18px;
+      text-decoration: none;
+      margin: 10px;
+      border-radius: 10px; 
+      overflow: hidden; 
+  }
+  
+  .image-button img {
+      width: 100%;
+      max-height: 150px; 
+      border-radius: 10px; 
+  }
+  
+  .button-text {
+      background: rgba(0, 0, 0, 0.2);
+      width: 100%;
+      display: block;
+      padding: 10px;
+      font-weight: bold;
+      text-transform: uppercase;
+  }
+  
+  .header-p{
+    display: flex;
+  }
+  
+  .text-p{
+    padding-left: 10px;
+  }
+  
+  #policeac{
+    font-size: 20px;
+    font-weight: bolder;
+  }
+  
+  #iml{
+    font-size: 15px;
+  }
+  
+  
+  .navbar-bottom-bar ul {
+    margin: 0;
+    padding: 0;
+  }
+  
+  
+  .navbar-bottom-bar {
+    background-color: white;
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.5); 
+    text-align: center;
+    margin-bottom: 3%;
+   
+
+  
+  }
+  
+  .navbar-bottom-bar a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 1em;
+    display: inline-block;
+  }
+  
+  .navbar-bottom-bar a:hover {
+    color: #0894d1;
+  }
+  
